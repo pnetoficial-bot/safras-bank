@@ -1,11 +1,4 @@
 # Safras Bank
-Passos (precisa de Node.js instalado e conta gratis em expo.dev):
-
-    npm install
-    npm install -g eas-cli
-    eas login
-    eas build:configure      # se perguntar, escolha Android
-    eas build -p android --profile preview
-
-Quando terminar, o terminal mostra um link para baixar o .apk.
-Senha do acesso dev: 1959
+1. Suba TODOS estes arquivos (incluindo a pasta .github) para o repositório no GitHub (substitua os antigos).
+2. Aba Actions > Build APK > Run workflow. Ao terminar, baixe o APK em Artifacts.
+3. Senha do acesso dev: 1959
