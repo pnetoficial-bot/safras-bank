@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Safras Bank",
+    "slug": "safras-bank",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0805",
+    "android": { "package": "com.safras.bank" }
+  }
+}
